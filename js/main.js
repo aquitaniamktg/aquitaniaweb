@@ -16,6 +16,13 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
+  const carousel = document.querySelector('.carousel');
+  if (carousel) {
+    const step = () => carousel.querySelector('.car-item').offsetWidth + 18;
+    document.querySelector('.car-btn.prev')?.addEventListener('click', () => carousel.scrollBy({ left: -step(), behavior: 'smooth' }));
+    document.querySelector('.car-btn.next')?.addEventListener('click', () => carousel.scrollBy({ left: step(), behavior: 'smooth' }));
+  }
+
   const form = document.querySelector('.contact-form form');
   if (form) {
     form.addEventListener('submit', (e) => {

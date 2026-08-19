@@ -11,10 +11,9 @@
 <body>
   <header class="site-header">
     <div class="header-inner">
-      <a href="index.html" class="logo"><img src="images/logo.png" alt="Aquitania"></a>
       <nav class="main-nav">
         <ul>
-          <li><a href="proyectos.html">Proyectos</a></li>
+          <li class="current"><a href="proyectos.html">Proyectos</a></li>
           <li class="has-dropdown">
             <button class="dropdown-toggle" type="button">Tiendas</button>
             <ul class="dropdown">
@@ -28,6 +27,7 @@
           <li><a href="contacto.html">Contacto</a></li>
         </ul>
       </nav>
+      <a href="index.html" class="logo"><img src="images/logo.png" alt="Aquitania"></a>
       <button class="menu-toggle" type="button" aria-label="Abrir menú">
         <span></span><span></span><span></span>
       </button>
@@ -35,48 +35,54 @@
   </header>
 
 <main>
-  <div class="hero hero-simple" style="background-image:url('images/proyectos-hero.jpg')"></div>
-  <section class="page-head">
-    <h1>Creamos el hogar 
-que habla de ti</h1>
+  <section class="hero" style="background-image:url('images/proyectos-hero.jpg')">
+    <div class="hero-inner"><h1>Creamos el hogar  que habla de ti</h1></div>
   </section>
-  <section style="padding-top:0;">
+  <section>
     <div class="container">
       <div class="project-row">
-        <div class="project-num">01</div>
-        <div class="project-text">
+        <div class="project-num-name">
+          <span class="project-num">01</span>
           <h2>ISLE</h2>
-          <p>Una vivienda frente al mar donde la luz entra por cada estancia. El mobiliario en tonos tierra y blanco roto acompaña la arquitectura sin imponerse, dejando que el paisaje sea siempre el protagonista.</p>
-          <a href="isle.html" class="link-discover">Descubrir →</a>
         </div>
         <div class="project-img"><img src="images/proyectos-cover-1.jpg" alt="Proyecto ISLE"></div>
+        <div class="project-text">
+          <p>Una vivienda frente al mar donde la luz entra por cada estancia. El mobiliario en tonos tierra y blanco roto acompaña la arquitectura sin imponerse, dejando que el paisaje sea siempre el protagonista.</p>
+          <a href="isle.html" class="btn">Descubrir</a>
+        </div>
       </div>
       <div class="project-row">
-        <div class="project-num">02</div>
-        <div class="project-text">
+        <div class="project-num-name">
+          <span class="project-num">02</span>
           <h2>NURA</h2>
-          <p>Una casa que se vive a través de su mobiliario: piezas que mezclan calidez y ligereza, elegidas para acompañar la vida al aire libre y las tardes que no quieres que terminen. Un recorrido pensado más para sentir que para mirar.</p>
-          <a href="nura.html" class="link-discover">Descubrir →</a>
         </div>
         <div class="project-img"><img src="images/proyectos-cover-2.jpg" alt="Proyecto NURA"></div>
+        <div class="project-text">
+          <p>Una casa que se vive a través de su mobiliario: piezas que mezclan calidez y ligereza, elegidas para acompañar la vida al aire libre y las tardes que no quieres que terminen. Un recorrido pensado más para sentir que para mirar.</p>
+          <a href="nura.html" class="btn">Descubrir</a>
+        </div>
       </div>
       <div class="project-row">
-        <div class="project-num">03</div>
-        <div class="project-text">
+        <div class="project-num-name">
+          <span class="project-num">03</span>
           <h2>GALA</h2>
-          <p>Una casa donde cada pieza suma carácter, entre texturas naturales, madera y detalles que invitan a quedarse un poco más. Un espacio que se descubre despacio, pieza a pieza.</p>
-          <a href="gala.html" class="link-discover">Descubrir →</a>
         </div>
         <div class="project-img"><img src="images/proyectos-cover-3.jpg" alt="Proyecto GALA"></div>
+        <div class="project-text">
+          <p>Una casa donde cada pieza suma carácter, entre texturas naturales, madera y detalles que invitan a quedarse un poco más. Un espacio que se descubre despacio, pieza a pieza.</p>
+          <a href="gala.html" class="btn">Descubrir</a>
+        </div>
       </div>
       <div class="project-row">
-        <div class="project-num">04</div>
-        <div class="project-text">
+        <div class="project-num-name">
+          <span class="project-num">04</span>
           <h2>REDOSSA</h2>
-          <p>Un piso donde el mobiliario en blanco y madera clara marca un ritmo sereno, con un rincón exterior de mimbre trenzado que invita a quedarse. Un espacio pensado para el día a día, sin renunciar al detalle. Descúbrelo.</p>
-          <a href="redossa.html" class="link-discover">Descubrir →</a>
         </div>
         <div class="project-img"><img src="images/proyectos-cover-4.jpg" alt="Proyecto REDOSSA"></div>
+        <div class="project-text">
+          <p>Un piso donde el mobiliario en blanco y madera clara marca un ritmo sereno, con un rincón exterior de mimbre trenzado que invita a quedarse. Un espacio pensado para el día a día, sin renunciar al detalle. Descúbrelo.</p>
+          <a href="redossa.html" class="btn">Descubrir</a>
+        </div>
       </div>
     </div>
   </section>
