@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contacto | Aquitania Mobles</title>
+<meta name="description" content="Ponte en contacto con Aquitania Mobles.">
+<link rel="icon" href="images/icon-small.png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="logo"><img src="images/logo.png" alt="Aquitania"></a>
+      <nav class="main-nav">
+        <ul>
+          <li><a href="proyectos.html">Proyectos</a></li>
+          <li class="has-dropdown">
+            <button class="dropdown-toggle" type="button">Tiendas</button>
+            <ul class="dropdown">
+              <li><a href="mao.html">Maó</a></li>
+              <li><a href="ciutadella.html">Ciutadella</a></li>
+              <li><a href="mallorca.html">Mallorca</a></li>
+              <li><a href="ibiza.html">Ibiza</a></li>
+            </ul>
+          </li>
+          <li><a href="firmas.html">Firmas</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+      <button class="menu-toggle" type="button" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+<main>
+  <section>
+    <div class="container contact-wrap">
+      <div class="contact-form">
+        <h1>Hagamos realidad tu próximo rincón favorito.</h1>
+        <form>
+          <div class="field"><label for="nombre">Nombre</label><input id="nombre" name="nombre" type="text" required></div>
+          <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" required></div>
+          <div class="field">
+            <label for="tienda">Elige tu tienda</label>
+            <select id="tienda" name="tienda">
+              <option value="">Selecciona una tienda</option>
+              <option>Mallorca</option>
+              <option>Ibiza</option>
+              <option>Ciutadella</option>
+              <option>Maó</option>
+            </select>
+          </div>
+          <div class="field"><label for="asunto">Asunto</label><input id="asunto" name="asunto" type="text"></div>
+          <div class="field"><label for="mensaje">Mensaje</label><textarea id="mensaje" name="mensaje"></textarea></div>
+          <button type="submit" class="btn">Enviar</button>
+          <p class="form-note"></p>
+        </form>
+      </div>
+      <div class="img-wrap"><img src="images/contacto-side.png" alt="Contacto Aquitania"></div>
+    </div>
+  </section>
+
+</main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <a href="index.html" class="logo"><img src="images/logo-footer.png" alt="Aquitania"></a>
+        <nav class="footer-social">
+          <a href="https://www.instagram.com/aquitaniamobles/" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://www.facebook.com/AquitaniaMenorca" target="_blank" rel="noopener">Facebook</a>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copy">© 2026 AQUITANIA. Todos los derechos reservados.</p>
+        <nav class="footer-links">
+          <a href="aviso-legal.html">Aviso legal</a>
+          <a href="privacidad.html">Política de privacidad</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
